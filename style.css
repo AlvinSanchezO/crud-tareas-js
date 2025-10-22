@@ -1,0 +1,110 @@
+/* Estilos generales */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1, h2 {
+    color: #333;
+    text-align: center;
+}
+
+/* (CREATE) Estilos del formulario */
+#task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex-grow: 1; /* El input toma todo el espacio posible */
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#task-form button {
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+#task-form button:hover {
+    background-color: #0056b3;
+}
+
+/* (READ) Estilos de la lista de tareas */
+#task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilos de cada tarea (LI) */
+.task-item {
+    display: flex;
+    justify-content: space-between; /* Texto a la izq, botones a la der */
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+
+.task-item:last-child {
+    border-bottom: none;
+}
+
+.task-item span {
+    font-size: 18px;
+    flex-grow: 1;
+}
+
+/* (UPDATE) Clase para tareas completadas */
+.task-item.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* (DELETE / UPDATE) Estilos de los botones de acción */
+.task-item .buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.task-item button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 5px;
+    transition: transform 0.2s;
+}
+
+.task-item button:hover {
+    transform: scale(1.2);
+}
+
+.btn-complete { color: #28a745; } /* Verde */
+.btn-delete { color: #dc3545; } /* Rojo */
+.btn-edit { color: #ffc107; } /* Amarillo */
